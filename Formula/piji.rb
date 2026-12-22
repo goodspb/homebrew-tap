@@ -1,22 +1,22 @@
-# Generated with JReleaser 1.27.0 at 2026-12-19T15:27:13.735448215Z
+# Generated with JReleaser 1.27.0 at 2026-12-22T15:01:06.889090747Z
 
 class Piji < Formula
   desc "A coding agent for the terminal, in Java"
   homepage "https://github.com/goodspb/piji"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/goodspb/piji/releases/download/v0.1.0/piji-0.1.0-linux-aarch_64.zip"
-    sha256 "cf2f811e94327e1a05352ff52283cd86ef302670675514f2707c8275b7f55cd2"
+    url "https://github.com/goodspb/piji/releases/download/v0.2.0/piji-0.2.0-linux-aarch_64.zip"
+    sha256 "27410213dc6d91352b633fc21626a55b3132e3af53fb6b7a04c1d991699fe46b"
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/goodspb/piji/releases/download/v0.1.0/piji-0.1.0-linux-x86_64.zip"
-    sha256 "8bdff4215f920b73e4ba17df06e4f1f042c486a718d4cb1df3aa70ec57e51c91"
+    url "https://github.com/goodspb/piji/releases/download/v0.2.0/piji-0.2.0-linux-x86_64.zip"
+    sha256 "7e311e69e2aa7efa09bc24c74be38bcae60eeafccfbd5ef3edd76fb860c9faa1"
   end
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/goodspb/piji/releases/download/v0.1.0/piji-0.1.0-osx-aarch_64.zip"
-    sha256 "44ed0cc0ca0d8dd79134c4386168c4bc279ab5e6ad5ac2a445da84de474d76b7"
+    url "https://github.com/goodspb/piji/releases/download/v0.2.0/piji-0.2.0-osx-aarch_64.zip"
+    sha256 "4cf847a7450a81977710731426d183add3575947a1836e8badce607611aab2d1"
   end
 
 
@@ -27,6 +27,6 @@ class Piji < Formula
 
   test do
     output = shell_output("#{bin}/piji --version")
-    assert_match "0.1.0", output
+    assert_match "0.2.0", output
   end
 end
